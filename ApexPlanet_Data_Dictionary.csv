@@ -1,0 +1,13 @@
+Column_Name,Data_Type,Description,Business_Relevance
+Order_ID,Text / Identifier,Unique order identification,Tracks individual orders
+Order_Date,Date (currently stored as text),Date of purchase,Analyzes sales trends over time
+Customer_ID,Text / Identifier,Unique customer identification,Identifies individual customers
+Customer_Name,Text,Name of customer,Supports customer-level analysis
+Age,Numeric,Age of customer,Supports age-based customer segmentation
+Gender,Categorical,Gender of customer,Helps analyze customer demographics
+City,Categorical,City of customer,Supports geographical sales analysis
+Product,Categorical,Name of purchased product,Identifies popular products
+Category,Categorical,Product category,Compares sales across product categories
+Quantity,Integer,Number of units purchased,Measures product demand
+Unit_Price,Decimal,Price of one unit,Helps analyze product pricing
+Total_Sales,Decimal,Total sales amount,Measures sales revenue
